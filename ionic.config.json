@@ -1,0 +1,8 @@
+{
+  "name": "tasker",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite",
+  "id": "ab79ad67"
+}
